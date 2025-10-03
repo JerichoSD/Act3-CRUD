@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Add PROFILE</title>
+
+        <style>
+            body{
+                background-image: url(bg.jpg);
+                background-size: cover;
+            }
+
+            table{
+                text-align: center;
+                margin: 0 auto;
+                background-color: blanchedalmond;
+                border: solid;
+            }
+
+            table, th, tr, td{
+                font-size: 36px;
+            }
+            tr{
+                border: solid 1px;
+            }
+
+        </style>
+
+    
+    </head>
+
+    <body>
+
+        <p><br><br><br></p>
+        <form>
+            <table>
+                <tr><td colspan="6" style="color: blueviolet;"><label><b>PROFILE</b></label></td></tr>
+                <tr>
+                    <td><label>Name</label></td>
+                    <td colspan="5"><input type="text" id="name" name="name" placeholder="Ex. Dineros, Jericho S." style="width: 780px; height: 30px; font-size: 24px;"></td>
+                </tr>
+                <tr>
+                    <td><label>Contact Number</label></td>
+                    <td><input type="number" id="contact" name="number" style="height: 30px; font-size: 24px;"></td>
+                    <td><label>Email</label></td>
+                    <td><input type="email" id="email" name="email" style="height: 30px; font-size: 24px;"></td>
+                </tr>
+                <tr>
+                    <td><label>Complete Address</label></td>
+                    <td colspan="5"><input type="text" id="address" name="address" style="height: 30px; font-size: 24px; width: 780px;"></td>
+                </tr>
+                <tr>
+                    <td><label>Social Media</label></td>
+                    <td colspan="5"><input type="url"  id="social" name="social" placeholder="Ex. facebook.com/jerichoxdineros" style="height: 30px; font-size: 24px; width: 780px;"></td>
+                </tr>
+                
+                <tr><td><br></td></tr>
+                <tr><td colspan="6" style="color: blueviolet;"><label><b>DESCRIPTION</b></label></td></tr>
+                <tr><td><label>Brief Description:</label></td></tr>
+                <tr><td colspan="6"><textarea placeholder="Describe yourself" id="descrip" name="descrip" rows="30px" style="height: 90px; font-size: 24px; width: 98%;"></textarea></td></tr>
+                <tr></tr>
+
+                <tr><td><br></td></tr>
+                <tr>
+                    <td colspan="6" style="color: blueviolet;"><label><b>ACHIEVEMENTS</b></label></td>
+                </tr>
+                <tr>
+                    <td rowspan="2"><label>Year:</label><input type="number" id="achievement_year1" name="achievement_year1"  style="height: 30px; font-size: 24px; width: 100px;"></td>
+                    <td colspan="5"><label>Achievement:</label><input type="text" id="achievement1" name="achievement1" placeholder="Ex.Hackaton 1st Runner Up" style="height: 30px; font-size: 24px; width: 665px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="5"><label>Where:</label><input type="text" id="achievement_where1" name="achievement_where1" placeholder="Ex.Bulacan State University" style="height: 30px; font-size: 24px; width: 780px;"></td>
+                </tr>
+                <tr>
+                    <td rowspan="2"><label>Year:</label><input type="number" id="achievement_year2" name="achievement_year2"  style="height: 30px; font-size: 24px; width: 100px;"></td>
+                    <td colspan="5"><label>Achievement:</label><input type="text" id="achievement2" name="achievement2" placeholder="Ex.Hackaton 1st Runner Up" style="height: 30px; font-size: 24px; width: 665px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="5"><label>Where:</label><input type="text" id="achievement_where2" name="achievement_where2" placeholder="Ex.Bulacan State University" style="height: 30px; font-size: 24px; width: 780px;"></td>
+                </tr>
+                <tr>
+                    <td rowspan="2"><label>Year:</label><input type="number" id="achievement_year3" name="achievement_year3"  style="height: 30px; font-size: 24px; width: 100px;"></td>
+                    <td colspan="5"><label>Achievement:</label><input type="text" id="achievement3" name="achievement3" placeholder="Ex.Hackaton 1st Runner Up" style="height: 30px; font-size: 24px; width: 665px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="5"><label>Where:</label><input type="text" id="achievement_where3" name="achievement_where3" placeholder="Ex.Bulacan State University" style="height: 30px; font-size: 24px; width: 780px;"></td>
+                </tr>
+                <tr><td><br></td></tr>
+                <tr>
+                    <td colspan="6" style="color: blueviolet;"><label><b>EXPERIENCE</b></label></td>
+                </tr>
+                <tr>
+                    <td rowspan="2"><label>Year:</label><input type="number" id="expyear1" name="expyear1"  style="height: 30px; font-size: 24px; width: 100px;"></td>
+                    <td colspan="5"><label>School:</label><input type="text" id="school1" name="school1" placeholder="Bulacan State University" style="height: 30px; font-size: 24px; width: 805px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="5"><label>Address:</label><input type="text" id="schooladdress1" name="schooladdress1" placeholder="Ex.Malolos, Bulacan" style="height: 30px; font-size: 24px; width: 780px;"></td>
+                </tr>
+                <tr>
+                    <td rowspan="2"><label>Year:</label><input type="number" id="expyear2" name="expyear2"  style="height: 30px; font-size: 24px; width: 100px;"></td>
+                    <td colspan="5"><label>School:</label><input type="text" id="school2" name="school2" placeholder="Bulacan State University" style="height: 30px; font-size: 24px; width: 805px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="5"><label>Address:</label><input type="text" id="schooladdress2" name="schooladdress2" placeholder="Ex.Malolos, Bulacan" style="height: 30px; font-size: 24px; width: 780px;"></td>
+                </tr>
+                <tr>
+                    <td rowspan="2"><label>Year:</label><input type="number" id="expyear2" name="expyear2"  style="height: 30px; font-size: 24px; width: 100px;"></td>
+                    <td colspan="5"><label>School:</label><input type="text" id="school2" name="school2" placeholder="Bulacan State University" style="height: 30px; font-size: 24px; width: 805px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="5"><label>Address:</label><input type="text" id="schooladdress2" name="schooladdress2" placeholder="Ex.Malolos, Bulacan" style="height: 30px; font-size: 24px; width: 780px;"></td>
+                </tr>
+                <tr><td><br></td></tr>
+                <tr><td colspan="6" style="color: blueviolet;"><label><b>EXPERTISE</b></label></td></tr>
+                <tr>
+                    <td colspan="1"><input type="text" id="expertise1" name="expertise1" placeholder="Eg.HTML" style="height: 30px; font-size: 24px;"></td>
+                    <td colspan="2"><input type="text" id="expertise2" name="expertise2" style="height: 30px; font-size: 24px;"></td>
+                    <td colspan="2"><input type="text" id="expertise3" name="expertise3" style="height: 30px; font-size: 24px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="1"><input type="text" id="expertise4" name="expertise4" style="height: 30px; font-size: 24px;"></td>
+                    <td colspan="2"><input type="text" id="expertise5" name="expertise5" style="height: 30px; font-size: 24px;"></td>
+                    <td colspan="2"><input type="text" id="expertise6" name="expertise6" style="height: 30px; font-size: 24px;"></td>
+                </tr>
+                <tr><td><br></td></tr>
+                <tr><td colspan="6" style="color: blueviolet;"><label><b>HOBBIES</b></label></td></tr>
+                <tr>
+                    <td colspan="1"><input type="text" id="hobby1" name="hobby1" placeholder="Eg. Playing Basketball" style="height: 30px; font-size: 24px;"></td>
+                    <td colspan="2"><input type="text" id="hobby2" name="hobby2" style="height: 30px; font-size: 24px;"></td>
+                    <td colspan="2"><input type="text" id="hobby3" name="hobby3" style="height: 30px; font-size: 24px;"></td>
+                </tr>
+                <tr>
+                    <td colspan="1"><input type="text" id="hobby4" name="hobby4" style="height: 30px; font-size: 24px;"></td>
+                    <td colspan="2"><input type="text" id="hobby5" name="hobby5" style="height: 30px; font-size: 24px;"></td>
+                    <td colspan="2"><input type="text" id="hobby6" name="hobby6" style="height: 30px; font-size: 24px;"></td>
+                </tr>
+                <tr><td><br></td></tr>
+                <tr>
+                    <td><label>Profile Picture</label></td>
+                    <td><input type="file" id="pfp" name="pfp" style="height: 40px; font-size: 24px;"></td>
+                </tr>
+                <tr><td><br></td></tr>
+
+                <tr>
+                    <td colspan="6"><input type="submit" value="Submit" style=" height: 45px; font-size: 40px; background-color: red;"> <input type="reset" value="Reset" style=" height: 45px; font-size: 40px; background-color: red;"></td>
+                </tr>
+                <tr><td><br></td></tr>
+
+
+
+
+
+            </table>
+        </form>
+        <p><pre></pre></p>
+        <p><pre></pre></p>
+        <p><pre></pre></p>
+        <p><pre></pre></p>
+
+        <form action="index.html" method="post">
+            <button type="submit" style="height: 100px; width: 200px; background-color: red;"><h1>Back</h1></button></form> 
+        <p><br><br><br></p>
+        
+
+
+    </body>
+
+
+</html>

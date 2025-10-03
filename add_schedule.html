@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Add Schedule</title>
+        <Style>
+            body{
+                background-image: url(bg2.jpg);
+                background-size: cover;
+                margin: 0 auto;
+                align-items: center;
+            }   
+            table, tr, th, td{
+                background-color: bisque;
+                text-align: center;
+                margin: 0 auto;
+                font-size: 30px;
+            }
+
+            table{
+                border: solid;
+            }
+            
+
+        </Style>
+        <p style="margin: 0 auto; font-size: 100px; text-align: center; color: goldenrod;"><br><b>ADD NEW SCHEDULE</b></p>
+
+    </head>
+
+    <body>
+        <p><br><br><br></p>
+        <form>
+            <table>
+                <tr>
+                    <td><label>Day of the Week</label></td>
+                    <td><select id="day" name="day" style="height: 33px; font-size: 25px;">
+                        <option>Sunday</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                    </select></td>
+                    <td></td>
+                    <td></td>
+                    
+                    <td><Label>Subject</Label></td>
+                    <td><input type="text" id="subject" name="subject" placeholder="Ex. IT 304" style="height: 33px; font-size: 25px"></input></td>
+                </tr>
+                <tr><td><br></td></tr>
+                <tr>
+                    <td><label>Class Start</label></td>
+                    <td><input type="time" id="start" name="start" style="height: 33px; font-size: 25px;"></input></td>
+                    <td></td>
+                    <td></td>
+                    <td><label>Class End</label></td>
+                    <td><input type="time" id="end" name="end" style="height: 33px; font-size: 25px;"></input></td>
+                </tr>
+                <tr><td><br></td></tr>
+                <tr>
+                    <td><label>Instructor</label></td>
+                    <td colspan="5"><input type="text" id="prof" name="prof" placeholder="Ex. Dela Cruz, Juan P." style="height: 33px; font-size: 25px; width: 600px;"></input></td>
+                </tr>
+                <tr><td><br></td></tr>
+                <tr>
+                    <td><label>Mode</label></td>
+                    <td colspan="4"><input type="radio" name="mode" id="mode" value="FTF" checked required></input><label for="FTF">Online</label>
+                        <input type="radio" name="mode" id="mode" value="ONLINE" checked required></input><label for="FTF">FacetoFace</label></td>
+                    <td><input type="submit" value="Submit" style=" height: 33px; font-size: 28px; background-color: lightsalmon;"> <input type="reset" value="Reset" style=" height: 33px; font-size: 28px; background-color: lightsalmon;"></td>
+                </tr>
+
+            </table>
+        </form>
+
+
+
+
+    </body>
+
+
+    <p><pre></pre></p>
+    <p><pre></pre></p>
+    <p><pre></pre></p>
+    <p><pre></pre></p>
+
+    <form action="index.html" method="post">
+        <button type="submit" style="height: 100px; width: 200px; background-color: red;"><h1>Back</h1></button></form> 
